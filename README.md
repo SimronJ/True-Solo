@@ -2,6 +2,8 @@
 
 Compare your League of Legends Solo/Duo rank with a personal performance simulation. Explore your last 100 eligible matches, see how you did against your role opponent, and inspect the numbers behind each game.
 
+![how it looks](https://github.com/SimronJ/True-Solo/blob/main/Screenshot%202026-12-18%20010538.png)
+
 <!-- true-solo-download:start -->
 **[Download TrueSolo.exe for Windows x64](https://github.com/SimronJ/True-Solo/releases/latest/download/TrueSolo.exe)**
 
